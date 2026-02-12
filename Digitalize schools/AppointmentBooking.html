@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+         <meta author="Khushboo and Farwa">
+        <meta lang="en">
+        <meta charset="UTF-8">
+
+        <link rel="stylesheet" href="AppointmentBooking.css" type="text/css">
+        <title>Appointment Booking</title>
+
+
+    </head> 
+    <body> 
+        <div class="container">
+
+            <div class="Form-content">
+            <h1>Book An Appointment</h1>
+            <label>Student Name:</label>
+            <input type="text" id="StudentName">
+
+            <label>Parent Name:</label>
+            <input type="text" id="ParentName">
+
+            <label>Teacher Name</label>
+            <select id="teacher"  onchange="updateTimeSlots()">
+                <option value="">Select Teacher</option>
+                <option value="Kamran">Kamran</option>
+                <option value="Urooj">Urooj</option>
+                <option value="Fatima">Fatima</option>
+                <option value="Amanullah">Amanullah</option>
+                <option value="Khalida">Khalida</option>
+                <option value="Riaz">Riaz</option>
+                <option value="Ali">Ali</option>
+                <option value="Saqib">Saqib</option>
+                <option value="Nadeem">Nadeem</option>
+            </select>
+
+            <label>Date</label>
+            <input type="date" id="date">
+
+            <label>Time Slot</label>
+            <select id="time">
+                <option value="">Select Time</option>
+            </select>
+
+            <label>Reason</label>
+            <textarea id="reason" rows="3"></textarea>
+
+            <button onclick="bookAppointment()">Book Now</button>
+        </div>
+<script src="AppointmentBooking.js"></script>
+
+        </div>
+
+    </body>
+</html>

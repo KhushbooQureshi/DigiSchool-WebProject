@@ -1,0 +1,174 @@
+#title{
+display: flex;
+flex-direction: row; 
+ /*justify-content: center;*/
+ align-items: center;
+
+}
+#title img{
+    width:9%;
+    margin-right: 20%;
+}
+
+#title h1{
+   
+    text-align: center;
+    margin-left: 4%;
+    color: #1800ad;
+   
+}
+
+
+
+
+
+
+
+
+#navbar{
+    background-color: #1800ad;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    margin-top: 3%;
+
+  
+}
+
+#navbar nav{
+    width: 100%;
+    padding:2%;
+}
+
+
+#navbar ul{
+     list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;  /* PERFECT spacing */
+    align-items: center;
+    padding: 0;                     /* remove huge padding */
+    margin: 0;   
+      
+}
+
+#navbar li{
+flex:1;
+text-align: center;
+font-size: 138%;
+}
+
+#navbar li a{
+  text-decoration: none;
+  color: white;
+}
+
+#navbar li a:hover{
+  text-decoration: none;
+  color: aqua;
+}
+
+#navbar li a:visited{
+  text-decoration: underline;
+  color: white;
+}
+
+
+
+#container{
+   display: flex;
+   flex-direction: row;
+}
+
+#container h1,p{
+color: #1800ad;
+}
+
+#image{
+padding-left: 20%;
+padding-right: 10%;
+padding-top: 8%;
+
+}
+
+#image h4{
+    padding-top: 5%;
+}
+
+
+/*this is for the logo and the school title*/
+
+
+
+
+
+#foot{
+    background-color: #1800ad;
+    color: white;
+    padding:20px 40px;
+    flex-direction: row;
+  bottom: 0;
+  padding-top: 30px;
+  margin-top: 20% ;
+}
+
+
+
+.listing{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    flex-direction: row;
+
+}
+
+.listing li{
+    flex:1;
+    min-width: 200px;
+}
+/*this will add divide to the page */
+.listing li:not(:last-child) {
+  border-right: 1px solid white;
+  padding-right: 30px;
+}
+
+
+
+.listing h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: white;
+}
+
+
+#foot img {
+   width: 25px;   /* controls icon size */
+  height: 25px;  /* keeps uniform shape */
+  object-fit: contain; /* ensures no distortion */
+  vertical-align: middle; /* aligns nicely with text */
+  margin: 0 5px;
+}
+
+
+#foot a{
+  color: white;
+}
+
+#foot a:hover{
+  color: aqua;
+}
+
+.grids h1{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.grids p{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}

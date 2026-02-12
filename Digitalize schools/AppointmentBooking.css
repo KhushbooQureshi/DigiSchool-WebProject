@@ -1,0 +1,78 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+#Container{
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+#Form-content{
+    padding: 40px;
+}
+
+#Form-content h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #667eea;
+}
+
+label{
+    display: block;
+    margin-top: 20px; 
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+input[type="text"], input[type="date"],select,textarea{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus , 
+select:focus, 
+textarea:focus {
+    outline: none; 
+    border-color: #667eea;
+}
+
+textarea{
+    resize: vertical;
+    min-height: 80px; 
+}
+
+button {
+    width: 100%;
+    padding: 15px; 
+    margin-top: 30px;
+    background: linear-gradient(135deg , #667eea 0% , #764ba2 100%);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s , box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
